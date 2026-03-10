@@ -19,9 +19,11 @@
   });
 
   /* ─── Smooth scroll for in-page links ──────────────────────────── */
-  document.querySelectorAll('a[href^="#"]').forEach((a) => {
+  document.querySelectorAll('a[href^="#"]:not([href="#"])').forEach((a) => {
     a.addEventListener("click", function (e) {
-      const target = document.querySelector(this.getAttribute("href"));
+      const href = this.getAttribute("href");
+      let target;
+      try { target = document.querySelector(href); } catch (_) { return; }
       if (!target) return;
       e.preventDefault();
       const hdr = document.querySelector(".site-header");
@@ -56,7 +58,7 @@
         }
       });
 
-      const msgEl = document.getElementById("apptMessage");
+      const msgEl = document.getElementById("apptFeedback");
       if (valid) {
         msgEl.innerHTML =
           '<div class="alert alert-success mt-3" role="alert">' +

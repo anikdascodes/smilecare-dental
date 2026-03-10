@@ -4,14 +4,14 @@
 
   <!-- Browser chrome -->
   <rect width="1200" height="740" rx="12" fill="#d0d7de"/>
-  <rect width="1200" height="38" fill="#c0c7ce" rx="12 12 0 0"/>
+  <rect width="1200" height="38" fill="#c0c7ce" rx="12"/>
   <rect y="19" width="1200" height="19" fill="#c0c7ce"/>
   <circle cx="26" cy="19" r="6" fill="#f87171"/>
   <circle cx="48" cy="19" r="6" fill="#fbbf24"/>
   <circle cx="70" cy="19" r="6" fill="#4ade80"/>
   <!-- URL bar - shows "Not Secure" -->
   <rect x="160" y="8" width="880" height="20" rx="10" fill="#fff" stroke="#e0e0e0"/>
-  <text x="172" y="22" font-family="Arial,sans-serif" font-size="11" fill="#e53e3e">† Not Secure</text>
+  <text x="172" y="22" font-family="Arial,sans-serif" font-size="11" fill="#e53e3e">ù Not Secure</text>
   <text x="280" y="22" font-family="Arial,sans-serif" font-size="11" fill="#666">smilecarechicago.com</text>
 
   <!-- Main site area background -->
@@ -43,14 +43,14 @@
   <rect y="116" width="1200" height="190" fill="url(#old-grad)"/>
   <!-- ALL CAPS, cramped headline -->
   <text x="60" y="165" font-family="Impact,Arial Narrow,sans-serif" font-size="32" fill="#ffffff">WELCOME TO SMILECARE DENTAL CLINIC</text>
-  <text x="60" y="198" font-family="Arial,sans-serif" font-size="16" fill="#ddeecc">Providing Quality Dental Care for the Whole Family Since 2008</text>
-  <text x="60" y="225" font-family="Arial,sans-serif" font-size="13" fill="#aabbcc">General Dentistry ∑ Cosmetic Dentistry ∑ Emergency Dental ∑ Orthodontics</text>
+  <text x="60" y="198" font-family="Arial,sans-serif" font-size="16" fill="#ddeecc">Providing Quality Dental Care for the Whole Family Since 2009</text>
+  <text x="60" y="225" font-family="Arial,sans-serif" font-size="13" fill="#aabbcc">General Dentistry ù Cosmetic Dentistry ù Emergency Dental ù Orthodontics</text>
   <!-- Old-style flat orange CTA button -->
   <rect x="60" y="240" width="220" height="38" rx="2" fill="#ff6600"/>
   <text x="88" y="265" font-family="Arial,sans-serif" font-size="14" font-weight="bold" fill="#ffffff">MAKE AN APPOINTMENT</text>
   <!-- Old clipart tooth in corner -->
   <rect x="980" y="130" width="180" height="160" rx="4" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.3)"/>
-  <text x="1040" y="220" font-family="serif" font-size="64" fill="rgba(255,255,255,0.3)">>∑</text>
+  <text x="1040" y="220" font-family="serif" font-size="64" fill="rgba(255,255,255,0.3)">>ù</text>
 
   <!-- THREE COLUMN CONTENT AREA (cluttered) -->
   <rect y="306" width="1200" height="270" fill="#ffffff"/>
@@ -101,6 +101,6 @@
   <text x="30" y="655" font-family="Arial,sans-serif" font-size="11" fill="#aaaaaa">Quick Links: Home | About Us | Our Services | Patient Forms | Appointment | Contact | Sitemap | Privacy Policy</text>
   <line x1="30" y1="665" x2="1170" y2="665" stroke="#444444" stroke-width="1"/>
   <text x="30" y="685" font-family="Arial,sans-serif" font-size="11" fill="#888888">SmileCare Dental Clinic  |  847 N Michigan Ave, Suite 300  |  Chicago, IL 60611</text>
-  <text x="30" y="703" font-family="Arial,sans-serif" font-size="11" fill="#888888">© 2011 SmileCare Dental. All rights reserved. Website by WebDesign4U</text>
-  <text x="30" y="722" font-family="Arial,sans-serif" font-size="10" fill="#666666">Best viewed in Internet Explorer 8 ∑ 1024x768 resolution recommended</text>
+  <text x="30" y="703" font-family="Arial,sans-serif" font-size="11" fill="#888888">ù 2011 SmileCare Dental. All rights reserved. Website by WebDesign4U</text>
+  <text x="30" y="722" font-family="Arial,sans-serif" font-size="10" fill="#666666">Best viewed in Internet Explorer 8 ù 1024x768 resolution recommended</text>
 </svg>

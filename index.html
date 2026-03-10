@@ -45,7 +45,7 @@
       "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "bestRating": "5", "reviewCount": "187" },
       "priceRange": "$$",
       "sameAs": [
-        "https://www.google.com/maps",
+        "https://www.google.com/maps/place/847+N+Michigan+Ave+Chicago+IL+60611",
         "https://www.facebook.com/smilecarechicago",
         "https://www.instagram.com/smilecarechicago"
       ]
@@ -61,7 +61,9 @@
         { "@type": "Question", "name": "Do you accept dental insurance?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, SmileCare accepts most major dental insurance plans including Delta Dental, Cigna, Aetna, MetLife, and BlueCross BlueShield. We'll verify your benefits before your appointment." } },
         { "@type": "Question", "name": "Are you accepting new patients?", "acceptedAnswer": { "@type": "Answer", "text": "Yes! SmileCare is actively welcoming new patients of all ages. We can typically schedule new-patient appointments within the same week." } },
         { "@type": "Question", "name": "Where is SmileCare Dental located in Chicago?", "acceptedAnswer": { "@type": "Answer", "text": "We are located at 847 N Michigan Avenue, Suite 300, Chicago, IL 60611 — easily accessible by CTA Red Line (Chicago station) and street parking." } },
-        { "@type": "Question", "name": "Do you offer emergency dental services?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. SmileCare offers same-day emergency dental appointments for toothaches, chipped or broken teeth, and dental trauma. Call (312) 555-0183 for urgent care." } }
+        { "@type": "Question", "name": "Do you offer emergency dental services?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. SmileCare offers same-day emergency dental appointments for toothaches, chipped or broken teeth, and dental trauma. Call (312) 555-0183 for urgent care." } },
+        { "@type": "Question", "name": "Do you offer payment plans for dental work?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. We offer 0% interest financing through CareCredit for qualifying treatment plans. Our care coordinator will walk you through your options before any procedure." } },
+        { "@type": "Question", "name": "How often should I visit the dentist?", "acceptedAnswer": { "@type": "Answer", "text": "The American Dental Association recommends checkups every 6 months for most patients. If you have gum disease, cavities, or other conditions, we may recommend more frequent visits." } }
       ]
     }
     </script>
@@ -80,7 +82,7 @@
     <a class="skip-link" href="#main-content">Skip to main content</a>
 
     <!-- ─── Announcement bar ──────────────────────────────────────── -->
-    <div class="announcement-bar" role="banner">
+    <div class="announcement-bar" role="complementary" aria-label="Announcement">
       &#127971; Now accepting new patients! &nbsp;
       <a href="#appointment">Book your first exam today</a> — same-week appointments available in Chicago.
     </div>
@@ -418,7 +420,7 @@
                     </div>
                     <div class="col-12">
                       <button class="btn-sc-primary w-100 py-3" type="submit">Request appointment →</button>
-                      <div id="apptMessage" role="alert" aria-live="polite"></div>
+                      <div id="apptFeedback" role="status" aria-live="polite"></div>
                     </div>
                   </div>
                 </form>
@@ -436,7 +438,7 @@
           <div class="row g-4 align-items-stretch">
             <div class="col-lg-4 reveal">
               <h2 class="fw-bold mb-3" style="color:var(--sc-dark)">Visit us in Chicago</h2>
-              <address class="text-muted not-italic">
+              <address class="text-muted">
                 <p class="mb-1 fw-semibold" style="color:var(--sc-dark)">SmileCare Dental Clinic</p>
                 <p class="mb-1">847 N Michigan Avenue, Suite 300</p>
                 <p class="mb-3">Chicago, IL 60611</p>
