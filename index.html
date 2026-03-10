@@ -1,0 +1,628 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- ─── Primary SEO (location-focused) ──────────────────────── -->
+    <title>SmileCare Dental Clinic | Family &amp; Cosmetic Dentist in Chicago, IL</title>
+    <meta
+      name="description"
+      content="SmileCare Dental Clinic offers family, cosmetic, and emergency dental care in Chicago, IL. Accepting new patients. Same-week appointments available. Call (312) 555-0183."
+    />
+    <link rel="canonical" href="https://www.smilecarechicago.com/" />
+
+    <!-- ─── Open Graph ────────────────────────────────────────────── -->
+    <meta property="og:type"        content="website" />
+    <meta property="og:title"       content="SmileCare Dental Clinic | Chicago Family Dentist" />
+    <meta property="og:description" content="Family and cosmetic dentistry in Chicago. Accepting new patients — same-week appointments available." />
+    <meta property="og:url"         content="https://www.smilecarechicago.com/" />
+    <meta property="og:image"       content="https://www.smilecarechicago.com/assets/images/hero-clinic.svg" />
+
+    <!-- ─── Schema: Dentist / LocalBusiness ──────────────────────── -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": ["Dentist", "LocalBusiness"],
+      "name": "SmileCare Dental Clinic",
+      "image": "https://www.smilecarechicago.com/assets/images/hero-clinic.svg",
+      "url": "https://www.smilecarechicago.com",
+      "telephone": "+1-312-555-0183",
+      "email": "appointments@smilecarechicago.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "847 N Michigan Avenue, Suite 300",
+        "addressLocality": "Chicago",
+        "addressRegion": "IL",
+        "postalCode": "60611",
+        "addressCountry": "US"
+      },
+      "geo": { "@type": "GeoCoordinates", "latitude": 41.8981, "longitude": -87.6245 },
+      "openingHoursSpecification": [
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:00", "closes": "18:00" },
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "14:00" }
+      ],
+      "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "bestRating": "5", "reviewCount": "187" },
+      "priceRange": "$$",
+      "sameAs": [
+        "https://www.google.com/maps",
+        "https://www.facebook.com/smilecarechicago",
+        "https://www.instagram.com/smilecarechicago"
+      ]
+    }
+    </script>
+
+    <!-- ─── Schema: FAQPage ───────────────────────────────────────── -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "Do you accept dental insurance?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, SmileCare accepts most major dental insurance plans including Delta Dental, Cigna, Aetna, MetLife, and BlueCross BlueShield. We'll verify your benefits before your appointment." } },
+        { "@type": "Question", "name": "Are you accepting new patients?", "acceptedAnswer": { "@type": "Answer", "text": "Yes! SmileCare is actively welcoming new patients of all ages. We can typically schedule new-patient appointments within the same week." } },
+        { "@type": "Question", "name": "Where is SmileCare Dental located in Chicago?", "acceptedAnswer": { "@type": "Answer", "text": "We are located at 847 N Michigan Avenue, Suite 300, Chicago, IL 60611 — easily accessible by CTA Red Line (Chicago station) and street parking." } },
+        { "@type": "Question", "name": "Do you offer emergency dental services?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. SmileCare offers same-day emergency dental appointments for toothaches, chipped or broken teeth, and dental trauma. Call (312) 555-0183 for urgent care." } }
+      ]
+    }
+    </script>
+
+    <!-- ─── Bootstrap CSS ─────────────────────────────────────────── -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- ─── Announcement bar ──────────────────────────────────────── -->
+    <div class="announcement-bar" role="banner">
+      &#127971; Now accepting new patients! &nbsp;
+      <a href="#appointment">Book your first exam today</a> — same-week appointments available in Chicago.
+    </div>
+
+    <!-- ─── Sticky header ─────────────────────────────────────────── -->
+    <header class="site-header">
+      <nav class="navbar navbar-expand-lg py-2" aria-label="Primary navigation">
+        <div class="container">
+          <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+            <span class="brand-mark" aria-hidden="true">SC</span>
+            <span class="navbar-brand-text">SmileCare <span class="fw-normal text-muted small">Dental Clinic</span></span>
+          </a>
+
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+            aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="mainNav">
+            <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+              <li class="nav-item"><a class="nav-link" data-page="index.html"   href="#services">Services</a></li>
+              <li class="nav-item"><a class="nav-link" href="#team">Our Team</a></li>
+              <li class="nav-item"><a class="nav-link" href="#testimonials">Reviews</a></li>
+              <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+              <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            </ul>
+            <a href="#appointment" class="btn-sc-primary">Book Appointment</a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main-content">
+
+      <!-- ─────────────────────────────────────────────────────────── -->
+      <!-- HERO                                                        -->
+      <!-- ─────────────────────────────────────────────────────────── -->
+      <section id="home" class="hero-section">
+        <div class="container">
+          <div class="row align-items-center g-5">
+            <div class="col-lg-6 reveal">
+              <p class="section-eyebrow mb-2">Chicago's trusted family dentist since 2009</p>
+              <h1 class="display-5 fw-bold lh-sm mb-3" style="color:var(--sc-dark)">
+                Healthy, beautiful smiles for every stage of life
+              </h1>
+              <p class="lead mb-4" style="color:var(--sc-muted)">
+                Compassionate dental care in the heart of Chicago. Accepting new patients with
+                same-week appointments available — because your smile shouldn't have to wait.
+              </p>
+              <div class="d-flex flex-wrap gap-2 mb-4">
+                <a href="#appointment" class="btn-sc-primary py-3 px-4">Book an appointment</a>
+                <a href="#services" class="btn-sc-outline py-3 px-4">Explore services</a>
+              </div>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="hero-trust-chip">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--sc-accent)" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  500+ happy patients
+                </span>
+                <span class="hero-trust-chip">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--sc-accent)" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  ★ 4.9 Google rating
+                </span>
+                <span class="hero-trust-chip">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--sc-accent)" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  15+ years in Chicago
+                </span>
+              </div>
+            </div>
+            <div class="col-lg-6 reveal">
+              <img
+                src="assets/images/hero-clinic.svg"
+                alt="Illustration of a smiling tooth with dental care icons representing SmileCare Dental Clinic's friendly approach"
+                width="600" height="520"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ─────────────────────────────────────────────────────────── -->
+      <!-- SERVICES                                                    -->
+      <!-- ─────────────────────────────────────────────────────────── -->
+      <section id="services" class="py-5 bg-white">
+        <div class="container">
+          <div class="text-center mb-5 reveal">
+            <p class="section-eyebrow">What we offer</p>
+            <h2 class="fw-bold" style="color:var(--sc-dark)">Comprehensive dental care under one roof</h2>
+            <p class="text-muted">From routine cleanings to full smile makeovers — we handle every stage of your dental health.</p>
+          </div>
+          <div class="row g-4">
+            <div class="col-md-6 col-lg-4 reveal">
+              <article class="service-card h-100">
+                <div class="service-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                </div>
+                <h3 class="h5 fw-bold mb-2">General Dentistry</h3>
+                <p class="text-muted small mb-0">Cleanings, fillings, X-rays, and comprehensive check-ups for patients of all ages. Your first line of defence for a healthy smile.</p>
+              </article>
+            </div>
+            <div class="col-md-6 col-lg-4 reveal">
+              <article class="service-card h-100">
+                <div class="service-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"/></svg>
+                </div>
+                <h3 class="h5 fw-bold mb-2">Cosmetic Dentistry</h3>
+                <p class="text-muted small mb-0">Veneers, bonding, smile makeovers, and treatments that enhance natural beauty while restoring confidence in your smile.</p>
+              </article>
+            </div>
+            <div class="col-md-6 col-lg-4 reveal">
+              <article class="service-card h-100">
+                <div class="service-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+                </div>
+                <h3 class="h5 fw-bold mb-2">Orthodontics</h3>
+                <p class="text-muted small mb-0">Traditional braces and clear aligner systems for teens and adults. We create treatment plans that fit your lifestyle and timeline.</p>
+              </article>
+            </div>
+            <div class="col-md-6 col-lg-4 reveal">
+              <article class="service-card h-100">
+                <div class="service-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9z"/></svg>
+                </div>
+                <h3 class="h5 fw-bold mb-2">Teeth Whitening</h3>
+                <p class="text-muted small mb-0">Professional in-office whitening and take-home systems to brighten your smile by several shades — safely and predictably.</p>
+              </article>
+            </div>
+            <div class="col-md-6 col-lg-4 reveal">
+              <article class="service-card h-100">
+                <div class="service-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                </div>
+                <h3 class="h5 fw-bold mb-2">Dental Implants</h3>
+                <p class="text-muted small mb-0">Permanent, natural-feeling tooth replacements that restore full bite function and protect jaw bone health for decades.</p>
+              </article>
+            </div>
+            <div class="col-md-6 col-lg-4 reveal">
+              <article class="service-card h-100" style="border-left:3px solid var(--sc-accent)">
+                <div class="service-icon" style="background:#eafaf6; color:var(--sc-accent)" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.5 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.41 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.18 6.18l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </div>
+                <h3 class="h5 fw-bold mb-2">Emergency Dental</h3>
+                <p class="text-muted small mb-0">Same-day care for toothaches, chipped or knocked-out teeth, and dental trauma. Call us and we will get you in today.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ─────────────────────────────────────────────────────────── -->
+      <!-- WHY SMILECARE                                               -->
+      <!-- ─────────────────────────────────────────────────────────── -->
+      <section id="why-us" class="py-5" style="background:var(--sc-surface)">
+        <div class="container">
+          <div class="row align-items-center g-5">
+            <div class="col-lg-6 reveal">
+              <p class="section-eyebrow">Why patients choose us</p>
+              <h2 class="fw-bold mb-4" style="color:var(--sc-dark)">Dental care that works around your life</h2>
+              <div class="row g-3">
+                <div class="col-12">
+                  <div class="d-flex gap-3 align-items-start p-3 bg-white rounded-3 border" style="border-color:var(--sc-border)!important">
+                    <span style="color:var(--sc-accent); font-size:1.4rem; line-height:1" aria-hidden="true">✓</span>
+                    <div><strong>No waitlist for new patients</strong><p class="text-muted small mb-0">Most new patients get in within the same week — no months-long waits.</p></div>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <div class="d-flex gap-3 align-items-start p-3 bg-white rounded-3 border" style="border-color:var(--sc-border)!important">
+                    <span style="color:var(--sc-accent); font-size:1.4rem; line-height:1" aria-hidden="true">✓</span>
+                    <div><strong>Evening and Saturday hours</strong><p class="text-muted small mb-0">Open until 6 pm weekdays and 2 pm Saturdays to fit your schedule.</p></div>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <div class="d-flex gap-3 align-items-start p-3 bg-white rounded-3 border" style="border-color:var(--sc-border)!important">
+                    <span style="color:var(--sc-accent); font-size:1.4rem; line-height:1" aria-hidden="true">✓</span>
+                    <div><strong>Insurance accepted + payment plans</strong><p class="text-muted small mb-0">We work with all major dental insurance providers and offer 0% financing options.</p></div>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <div class="d-flex gap-3 align-items-start p-3 bg-white rounded-3 border" style="border-color:var(--sc-border)!important">
+                    <span style="color:var(--sc-accent); font-size:1.4rem; line-height:1" aria-hidden="true">✓</span>
+                    <div><strong>Digital X-rays and modern equipment</strong><p class="text-muted small mb-0">90% less radiation than traditional X-rays, with same-day digital results.</p></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-6 reveal">
+              <div class="row g-3 text-center">
+                <div class="col-6"><div class="p-4 bg-white rounded-3 border" style="border-color:var(--sc-border)!important"><p class="display-5 fw-bold mb-1" style="color:var(--sc-primary)">500+</p><p class="text-muted small mb-0">Patients treated</p></div></div>
+                <div class="col-6"><div class="p-4 bg-white rounded-3 border" style="border-color:var(--sc-border)!important"><p class="display-5 fw-bold mb-1" style="color:var(--sc-accent)">4.9★</p><p class="text-muted small mb-0">Google rating</p></div></div>
+                <div class="col-6"><div class="p-4 bg-white rounded-3 border" style="border-color:var(--sc-border)!important"><p class="display-5 fw-bold mb-1" style="color:var(--sc-primary)">15</p><p class="text-muted small mb-0">Years in Chicago</p></div></div>
+                <div class="col-6"><div class="p-4 bg-white rounded-3 border" style="border-color:var(--sc-border)!important"><p class="display-5 fw-bold mb-1" style="color:var(--sc-accent)">98%</p><p class="text-muted small mb-0">Would recommend us</p></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ─────────────────────────────────────────────────────────── -->
+      <!-- TEAM                                                        -->
+      <!-- ─────────────────────────────────────────────────────────── -->
+      <section id="team" class="py-5 bg-white">
+        <div class="container">
+          <div class="text-center mb-5 reveal">
+            <p class="section-eyebrow">The people behind your smile</p>
+            <h2 class="fw-bold" style="color:var(--sc-dark)">Meet our dental team</h2>
+            <p class="text-muted">Experienced, compassionate, and genuinely invested in your long-term dental health.</p>
+          </div>
+          <div class="row g-4 justify-content-center">
+            <div class="col-md-6 col-lg-4 reveal">
+              <article class="team-card">
+                <div class="team-avatar">PM</div>
+                <h3 class="h5 fw-bold mb-1">Dr. Priya Mehta, DDS</h3>
+                <p class="text-muted small fw-semibold mb-2">Lead Dentist &amp; Founder</p>
+                <p class="text-muted small mb-0">15+ years in family and cosmetic dentistry. Dr. Mehta founded SmileCare with the belief that preventive care and patient education produce lifelong oral health.</p>
+              </article>
+            </div>
+            <div class="col-md-6 col-lg-4 reveal">
+              <article class="team-card">
+                <div class="team-avatar" style="background:var(--sc-surface-alt); color:var(--sc-accent)">JC</div>
+                <h3 class="h5 fw-bold mb-1">Dr. James Cole, DDS, MS</h3>
+                <p class="text-muted small fw-semibold mb-2">Orthodontist</p>
+                <p class="text-muted small mb-0">Board-certified orthodontist specialising in Invisalign clear aligners and teen braces. Dr. Cole has straightened over 800 smiles in the Chicago metro area.</p>
+              </article>
+            </div>
+            <div class="col-md-6 col-lg-4 reveal">
+              <article class="team-card">
+                <div class="team-avatar" style="background:#f0fdf4; color:#16a34a">SC</div>
+                <h3 class="h5 fw-bold mb-1">Sofia Chen, RDH</h3>
+                <p class="text-muted small fw-semibold mb-2">Registered Dental Hygienist</p>
+                <p class="text-muted small mb-0">With a focus on patient comfort and periodontal health, Sofia makes every cleaning a positive experience — especially for anxious patients and children.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ─────────────────────────────────────────────────────────── -->
+      <!-- TESTIMONIALS                                                -->
+      <!-- ─────────────────────────────────────────────────────────── -->
+      <section id="testimonials" class="py-5" style="background:var(--sc-surface)">
+        <div class="container">
+          <div class="text-center mb-5 reveal">
+            <p class="section-eyebrow">Patient reviews</p>
+            <h2 class="fw-bold" style="color:var(--sc-dark)">What our patients are saying</h2>
+          </div>
+          <div class="row g-4">
+            <div class="col-md-4 reveal">
+              <blockquote class="testimonial-card h-100 mb-0">
+                <p class="star-row mb-3" aria-label="5 out of 5 stars">★★★★★</p>
+                <p class="mb-4">"Best dental experience I've had in Chicago. Dr. Mehta took the time to explain everything and made me feel totally comfortable. The office is modern and spotlessly clean."</p>
+                <footer class="text-muted small"><strong>Rachel T.</strong> — Verified Google Review</footer>
+              </blockquote>
+            </div>
+            <div class="col-md-4 reveal">
+              <blockquote class="testimonial-card h-100 mb-0">
+                <p class="star-row mb-3" aria-label="5 out of 5 stars">★★★★★</p>
+                <p class="mb-4">"Chipped a tooth on a Friday afternoon and they got me in same day. Quick, painless, and reasonably priced. This is now my permanent dentist."</p>
+                <footer class="text-muted small"><strong>Marcus W.</strong> — Verified Google Review</footer>
+              </blockquote>
+            </div>
+            <div class="col-md-4 reveal">
+              <blockquote class="testimonial-card h-100 mb-0">
+                <p class="star-row mb-3" aria-label="5 out of 5 stars">★★★★★</p>
+                <p class="mb-4">"My whole family switched to SmileCare two years ago. The kids actually look forward to their check-ups, which says everything about how great this team is."</p>
+                <footer class="text-muted small"><strong>Amanda K.</strong> — Verified Google Review</footer>
+              </blockquote>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ─────────────────────────────────────────────────────────── -->
+      <!-- APPOINTMENT CTA + FORM                                      -->
+      <!-- ─────────────────────────────────────────────────────────── -->
+      <section id="appointment" class="appt-section py-5">
+        <div class="container">
+          <div class="row g-5 align-items-start">
+            <div class="col-lg-5 reveal">
+              <p class="section-eyebrow">Ready to get started?</p>
+              <h2 class="fw-bold mb-3" style="color:var(--sc-dark)">Book your appointment today</h2>
+              <p class="text-muted mb-4">Complete the form and we will call you within 2 hours to confirm your appointment time. New patients welcome!</p>
+              <ul class="list-unstyled text-muted small">
+                <li class="mb-2">📍 847 N Michigan Ave, Suite 300, Chicago, IL 60611</li>
+                <li class="mb-2">📞 <a href="tel:+13125550183">(312) 555-0183</a></li>
+                <li class="mb-2">✉️ <a href="mailto:appointments@smilecarechicago.com">appointments@smilecarechicago.com</a></li>
+                <li class="mb-0">🕐 Mon–Fri 8 am–6 pm · Sat 9 am–2 pm</li>
+              </ul>
+            </div>
+            <div class="col-lg-7 reveal">
+              <div class="bg-white rounded-3 p-4 p-md-5 border" style="border-color:var(--sc-border)!important; box-shadow:0 4px 20px rgba(17,103,161,0.08)">
+                <h3 class="h5 fw-bold mb-4">Request an appointment</h3>
+                <form id="appointmentForm" novalidate>
+                  <div class="row g-3">
+                    <div class="col-md-6">
+                      <label class="form-label fw-medium" for="patientName">Full name <span class="text-danger" aria-hidden="true">*</span></label>
+                      <input class="form-control" id="patientName" name="patientName" type="text" required placeholder="Jane Smith" autocomplete="name" />
+                      <div class="invalid-feedback">Please enter your name.</div>
+                    </div>
+                    <div class="col-md-6">
+                      <label class="form-label fw-medium" for="patientPhone">Phone number <span class="text-danger" aria-hidden="true">*</span></label>
+                      <input class="form-control" id="patientPhone" name="patientPhone" type="tel" required placeholder="(312) 555-0100" autocomplete="tel" />
+                      <div class="invalid-feedback">Please enter your phone number.</div>
+                    </div>
+                    <div class="col-md-6">
+                      <label class="form-label fw-medium" for="patientEmail">Email address <span class="text-danger" aria-hidden="true">*</span></label>
+                      <input class="form-control" id="patientEmail" name="patientEmail" type="email" required placeholder="jane@email.com" autocomplete="email" />
+                      <div class="invalid-feedback">Please enter a valid email address.</div>
+                    </div>
+                    <div class="col-md-6">
+                      <label class="form-label fw-medium" for="serviceType">Service needed</label>
+                      <select class="form-select" id="serviceType" name="serviceType">
+                        <option value="">Select a service</option>
+                        <option>New patient exam &amp; cleaning</option>
+                        <option>Cosmetic consultation</option>
+                        <option>Orthodontics / aligners</option>
+                        <option>Teeth whitening</option>
+                        <option>Dental implants</option>
+                        <option>Emergency dental care</option>
+                        <option>Other</option>
+                      </select>
+                    </div>
+                    <div class="col-md-6">
+                      <label class="form-label fw-medium" for="preferredDate">Preferred date</label>
+                      <input class="form-control" id="preferredDate" name="preferredDate" type="date" />
+                    </div>
+                    <div class="col-md-6">
+                      <label class="form-label fw-medium" for="newPatient">Are you a new patient?</label>
+                      <select class="form-select" id="newPatient" name="newPatient">
+                        <option value="yes">Yes, new patient</option>
+                        <option value="no">No, returning patient</option>
+                      </select>
+                    </div>
+                    <div class="col-12">
+                      <label class="form-label fw-medium" for="apptMessage">Message (optional)</label>
+                      <textarea class="form-control" id="apptMessage" name="apptMessage" rows="3" placeholder="Let us know anything important about your dental needs or concerns."></textarea>
+                    </div>
+                    <div class="col-12">
+                      <button class="btn-sc-primary w-100 py-3" type="submit">Request appointment →</button>
+                      <div id="apptMessage" role="alert" aria-live="polite"></div>
+                    </div>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ─────────────────────────────────────────────────────────── -->
+      <!-- CONTACT + MAP                                               -->
+      <!-- ─────────────────────────────────────────────────────────── -->
+      <section id="contact" class="py-5 bg-white">
+        <div class="container">
+          <div class="row g-4 align-items-stretch">
+            <div class="col-lg-4 reveal">
+              <h2 class="fw-bold mb-3" style="color:var(--sc-dark)">Visit us in Chicago</h2>
+              <address class="text-muted not-italic">
+                <p class="mb-1 fw-semibold" style="color:var(--sc-dark)">SmileCare Dental Clinic</p>
+                <p class="mb-1">847 N Michigan Avenue, Suite 300</p>
+                <p class="mb-3">Chicago, IL 60611</p>
+                <p class="mb-1">📞 <a href="tel:+13125550183">(312) 555-0183</a></p>
+                <p class="mb-3">✉️ <a href="mailto:appointments@smilecarechicago.com">appointments@smilecarechicago.com</a></p>
+              </address>
+              <h3 class="h6 fw-bold mb-2">Office Hours</h3>
+              <table class="text-muted small w-100">
+                <tbody>
+                  <tr><td>Monday – Friday</td><td class="text-end">8:00 am – 6:00 pm</td></tr>
+                  <tr><td>Saturday</td><td class="text-end">9:00 am – 2:00 pm</td></tr>
+                  <tr><td>Sunday</td><td class="text-end">Closed</td></tr>
+                </tbody>
+              </table>
+              <p class="text-muted small mt-3">Accessible via CTA Red Line (Chicago Ave station). Street and garage parking available.</p>
+            </div>
+            <div class="col-lg-8 reveal">
+              <div class="map-placeholder h-100">
+                <div class="text-center p-4">
+                  <p class="mb-1 fw-semibold" style="color:var(--sc-primary)">Interactive Map</p>
+                  <p class="text-muted small">847 N Michigan Ave, Suite 300, Chicago, IL 60611<br />
+                  Replace this placeholder with a <code>&lt;iframe&gt;</code> Google Maps embed for production.</p>
+                  <a href="https://maps.google.com/?q=847+N+Michigan+Ave+Chicago+IL" target="_blank" rel="noopener" class="btn-sc-outline mt-2 d-inline-block" style="font-size:0.85rem; padding:0.4rem 1rem">Get directions</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ─────────────────────────────────────────────────────────── -->
+      <!-- FAQ (local SEO)                                             -->
+      <!-- ─────────────────────────────────────────────────────────── -->
+      <section id="faq" class="py-5" style="background:var(--sc-surface)">
+        <div class="container">
+          <div class="row justify-content-center">
+            <div class="col-lg-8">
+              <div class="text-center mb-5 reveal">
+                <p class="section-eyebrow">Questions answered</p>
+                <h2 class="fw-bold" style="color:var(--sc-dark)">Frequently asked questions</h2>
+              </div>
+              <div class="accordion reveal" id="faqAccordion">
+                <div class="accordion-item border-0 mb-2" style="background:var(--sc-surface)">
+                  <h3 class="accordion-header">
+                    <button class="accordion-button fw-semibold rounded-3" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="true" aria-controls="faq1">
+                      Do you accept dental insurance?
+                    </button>
+                  </h3>
+                  <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body text-muted">Yes! SmileCare accepts most major dental insurance plans including Delta Dental, Cigna, Aetna, MetLife, United Concordia, and BlueCross BlueShield. We'll verify your benefits before your appointment so there are no surprises.</div>
+                  </div>
+                </div>
+                <div class="accordion-item border-0 mb-2">
+                  <h3 class="accordion-header">
+                    <button class="accordion-button collapsed fw-semibold rounded-3" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">
+                      Are you accepting new patients?
+                    </button>
+                  </h3>
+                  <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body text-muted">Absolutely. SmileCare is actively welcoming new patients of all ages. We can typically schedule new-patient exams and cleanings within the same week.</div>
+                  </div>
+                </div>
+                <div class="accordion-item border-0 mb-2">
+                  <h3 class="accordion-header">
+                    <button class="accordion-button collapsed fw-semibold rounded-3" type="button" data-bs-toggle="collapse" data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">
+                      Where exactly is SmileCare located in Chicago?
+                    </button>
+                  </h3>
+                  <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body text-muted">We are at 847 N Michigan Avenue, Suite 300, Chicago, IL 60611 — in the Magnificent Mile area. We are a 3-minute walk from the CTA Red Line Chicago Ave stop and have nearby parking garages.</div>
+                  </div>
+                </div>
+                <div class="accordion-item border-0 mb-2">
+                  <h3 class="accordion-header">
+                    <button class="accordion-button collapsed fw-semibold rounded-3" type="button" data-bs-toggle="collapse" data-bs-target="#faq4" aria-expanded="false" aria-controls="faq4">
+                      Do you offer emergency dental services in Chicago?
+                    </button>
+                  </h3>
+                  <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body text-muted">Yes. We offer same-day emergency appointments for toothaches, cracked or chipped teeth, dental abscesses, and knocked-out teeth. Call (312) 555-0183 and we will fit you in as soon as possible.</div>
+                  </div>
+                </div>
+                <div class="accordion-item border-0 mb-2">
+                  <h3 class="accordion-header">
+                    <button class="accordion-button collapsed fw-semibold rounded-3" type="button" data-bs-toggle="collapse" data-bs-target="#faq5" aria-expanded="false" aria-controls="faq5">
+                      Do you offer payment plans for dental work?
+                    </button>
+                  </h3>
+                  <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body text-muted">Yes. We offer 0% interest financing through CareCredit for qualifying treatment plans. Our care coordinator will walk you through your options before any procedure.</div>
+                  </div>
+                </div>
+                <div class="accordion-item border-0">
+                  <h3 class="accordion-header">
+                    <button class="accordion-button collapsed fw-semibold rounded-3" type="button" data-bs-toggle="collapse" data-bs-target="#faq6" aria-expanded="false" aria-controls="faq6">
+                      How often should I visit the dentist in Chicago?
+                    </button>
+                  </h3>
+                  <div id="faq6" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body text-muted">The American Dental Association recommends checkups every 6 months for most patients. If you have gum disease, cavities, or other conditions, we may recommend more frequent visits. Book your next cleaning today.</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ─────────────────────────────────────────────────────────── -->
+      <!-- APPOINTMENT CTA BAND                                        -->
+      <!-- ─────────────────────────────────────────────────────────── -->
+      <section class="py-5 bg-white">
+        <div class="container reveal">
+          <div class="cta-band text-center">
+            <h2 class="h3 fw-bold text-white mb-2">Ready for your best smile?</h2>
+            <p class="text-white mb-4 opacity-90">New and returning patients welcome. Same-week appointments available in Chicago.</p>
+            <div class="d-flex justify-content-center flex-wrap gap-3">
+              <a href="#appointment" class="btn btn-light fw-bold px-4 py-2">Book your appointment</a>
+              <a href="tel:+13125550183" class="btn btn-outline-light fw-bold px-4 py-2">Call (312) 555-0183</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- ─── Footer ────────────────────────────────────────────────── -->
+    <footer class="site-footer py-5">
+      <div class="container">
+        <div class="row g-4 mb-4">
+          <div class="col-md-4">
+            <h2 class="footer-heading">SmileCare Dental Clinic</h2>
+            <p class="small mb-2">847 N Michigan Avenue, Suite 300<br />Chicago, IL 60611</p>
+            <p class="small mb-0"><a href="tel:+13125550183">(312) 555-0183</a><br /><a href="mailto:appointments@smilecarechicago.com">appointments@smilecarechicago.com</a></p>
+          </div>
+          <div class="col-md-2">
+            <h2 class="footer-heading">Services</h2>
+            <ul class="list-unstyled small">
+              <li><a href="#services">General Dentistry</a></li>
+              <li><a href="#services">Cosmetic Dentistry</a></li>
+              <li><a href="#services">Orthodontics</a></li>
+              <li><a href="#services">Whitening</a></li>
+              <li><a href="#services">Implants</a></li>
+              <li><a href="#services">Emergency</a></li>
+            </ul>
+          </div>
+          <div class="col-md-2">
+            <h2 class="footer-heading">Clinic</h2>
+            <ul class="list-unstyled small">
+              <li><a href="#team">Our Team</a></li>
+              <li><a href="#testimonials">Reviews</a></li>
+              <li><a href="#faq">FAQ</a></li>
+              <li><a href="#contact">Directions</a></li>
+              <li><a href="case-study.html">Redesign Story</a></li>
+            </ul>
+          </div>
+          <div class="col-md-4">
+            <h2 class="footer-heading">Hours</h2>
+            <table class="small w-100 mb-3">
+              <tbody>
+                <tr><td>Monday – Friday</td><td class="text-end">8:00 am – 6:00 pm</td></tr>
+                <tr><td>Saturday</td><td class="text-end">9:00 am – 2:00 pm</td></tr>
+                <tr><td>Sunday</td><td class="text-end">Closed</td></tr>
+              </tbody>
+            </table>
+            <a href="#appointment" class="btn-sc-primary d-block text-center py-2">Book online</a>
+          </div>
+        </div>
+        <hr style="border-color:#2a3c50" />
+        <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 small">
+          <p class="mb-0">© 2026 SmileCare Dental Clinic. All rights reserved.</p>
+          <nav aria-label="Footer legal links">
+            <a href="#" class="me-3">Privacy Policy</a>
+            <a href="#" class="me-3">Terms of Use</a>
+            <a href="#" class="me-3">Accessibility</a>
+            <a href="case-study.html">View Redesign Case Study</a>
+          </nav>
+        </div>
+      </div>
+    </footer>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+    ></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

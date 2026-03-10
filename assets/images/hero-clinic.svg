@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="520" viewBox="0 0 600 520" role="img" aria-labelledby="hc-title hc-desc">
+  <title id="hc-title">SmileCare Dental Clinic illustration</title>
+  <desc id="hc-desc">Abstract illustration representing a modern dental clinic with a smiling face, tooth icon, and care symbols.</desc>
+
+  <!-- Background gradient -->
+  <defs>
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e0f4fd"/>
+      <stop offset="100%" stop-color="#d4f5ec"/>
+    </linearGradient>
+    <linearGradient id="circle-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1167a1"/>
+      <stop offset="100%" stop-color="#17a589"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="520" fill="url(#bg-grad)" rx="20"/>
+
+  <!-- Decorative dots -->
+  <circle cx="50"  cy="60"  r="4" fill="#93c5da" opacity="0.5"/>
+  <circle cx="80"  cy="120" r="3" fill="#93c5da" opacity="0.4"/>
+  <circle cx="30"  cy="200" r="5" fill="#a7f3de" opacity="0.5"/>
+  <circle cx="550" cy="80"  r="4" fill="#93c5da" opacity="0.5"/>
+  <circle cx="570" cy="160" r="3" fill="#a7f3de" opacity="0.4"/>
+  <circle cx="530" cy="420" r="5" fill="#93c5da" opacity="0.5"/>
+  <circle cx="40"  cy="400" r="4" fill="#a7f3de" opacity="0.5"/>
+
+  <!-- Large central circle (gradient) -->
+  <circle cx="300" cy="240" r="170" fill="url(#circle-grad)" opacity="0.1"/>
+  <circle cx="300" cy="240" r="140" fill="url(#circle-grad)" opacity="0.12"/>
+
+  <!-- Tooth icon (main) -->
+  <g transform="translate(300, 220)">
+    <!-- Tooth body -->
+    <path d="M-52,-60 C-52,-85 -30,-100 0,-100 C30,-100 52,-85 52,-60 C52,-30 40,10 30,50 C20,80 10,90 0,90 C-10,90 -20,80 -30,50 C-40,10 -52,-30 -52,-60 Z"
+          fill="#fff" stroke="#1167a1" stroke-width="3" opacity="0.95"/>
+    <!-- Tooth highlight -->
+    <path d="M-30,-70 C-28,-80 -15,-90 0,-90 C15,-90 28,-80 30,-70" fill="none" stroke="#e0f4fd" stroke-width="4" stroke-linecap="round"/>
+    <!-- Tooth roots -->
+    <rect x="-20" y="62" width="14" height="30" rx="7" fill="#17a589" opacity="0.7"/>
+    <rect x="6"   y="62" width="14" height="30" rx="7" fill="#17a589" opacity="0.7"/>
+  </g>
+
+  <!-- Smile arc (below tooth) -->
+  <path d="M220,350 Q300,400 380,350" fill="none" stroke="#1167a1" stroke-width="5" stroke-linecap="round" opacity="0.35"/>
+
+  <!-- Cross / health icon - top right -->
+  <g transform="translate(460, 130)">
+    <rect x="-8"  y="-28" width="16" height="56" rx="5" fill="#1167a1" opacity="0.7"/>
+    <rect x="-28" y="-8"  width="56" height="16" rx="5" fill="#1167a1" opacity="0.7"/>
+  </g>
+
+  <!-- Sparkle stars - top left -->
+  <g transform="translate(130, 130)">
+    <line x1="0" y1="-12" x2="0" y2="12" stroke="#17a589" stroke-width="2.5" stroke-linecap="round" opacity="0.7"/>
+    <line x1="-12" y1="0" x2="12" y2="0" stroke="#17a589" stroke-width="2.5" stroke-linecap="round" opacity="0.7"/>
+    <line x1="-8" y1="-8" x2="8" y2="8" stroke="#17a589" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
+    <line x1="8" y1="-8" x2="-8" y2="8" stroke="#17a589" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
+  </g>
+  <g transform="translate(490, 320)">
+    <line x1="0" y1="-10" x2="0" y2="10" stroke="#1167a1" stroke-width="2.5" stroke-linecap="round" opacity="0.5"/>
+    <line x1="-10" y1="0" x2="10" y2="0" stroke="#1167a1" stroke-width="2.5" stroke-linecap="round" opacity="0.5"/>
+  </g>
+
+  <!-- Small floating cards -->
+  <!-- Card 1: 500+ Patients -->
+  <g transform="translate(80, 280)">
+    <rect x="0" y="0" width="130" height="52" rx="10" fill="#fff" stroke="#cce0f0" stroke-width="1"/>
+    <text x="14" y="22" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="800" fill="#1167a1">500+</text>
+    <text x="14" y="38" font-family="Inter,Arial,sans-serif" font-size="10" fill="#5c7080">Happy patients</text>
+  </g>
+  <!-- Card 2: 5 Star -->
+  <g transform="translate(390, 340)">
+    <rect x="0" y="0" width="130" height="52" rx="10" fill="#fff" stroke="#cce0f0" stroke-width="1"/>
+    <text x="14" y="22" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="800" fill="#f59e0b"></text>
+    <text x="14" y="38" font-family="Inter,Arial,sans-serif" font-size="10" fill="#5c7080">Google rating</text>
+  </g>
+  <!-- Card 3: 15 Years -->
+  <g transform="translate(460, 200)">
+    <rect x="0" y="0" width="120" height="52" rx="10" fill="#fff" stroke="#cce0f0" stroke-width="1"/>
+    <text x="14" y="22" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="800" fill="#17a589">15 yrs</text>
+    <text x="14" y="38" font-family="Inter,Arial,sans-serif" font-size="10" fill="#5c7080">In Chicago</text>
+  </g>
+
+  <!-- Bottom wave decoration -->
+  <path d="M0,470 Q150,440 300,465 Q450,490 600,460 L600,520 L0,520 Z" fill="#d4eefd" opacity="0.4"/>
+</svg>

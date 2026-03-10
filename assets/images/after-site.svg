@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="740" viewBox="0 0 1200 740" role="img" aria-labelledby="as-title as-desc">
+  <title id="as-title">SmileCare redesigned website screenshot (after redesign)</title>
+  <desc id="as-desc">Mockup of the modern SmileCare Dental website after redesign, showing clean layout, professional design, and clear CTAs.</desc>
+
+  <!-- Browser chrome -->
+  <rect width="1200" height="740" rx="12" fill="#e2e8f0"/>
+  <rect width="1200" height="38" fill="#dde4ec" rx="12 12 0 0"/>
+  <rect y="19" width="1200" height="19" fill="#dde4ec"/>
+  <circle cx="26" cy="19" r="6" fill="#f87171"/>
+  <circle cx="48" cy="19" r="6" fill="#fbbf24"/>
+  <circle cx="70" cy="19" r="6" fill="#4ade80"/>
+  <!-- Clean secure URL bar -->
+  <rect x="160" y="8" width="880" height="20" rx="10" fill="#ffffff" stroke="#d0dae4"/>
+  <text x="172" y="22" font-family="Inter,Arial,sans-serif" font-size="11" fill="#22c55e">=</text>
+  <text x="192" y="22" font-family="Inter,Arial,sans-serif" font-size="11" fill="#374151">smilecarechicago.com</text>
+
+  <!-- Site background -->
+  <rect y="38" x="0" width="1200" height="702" fill="#f8fbfe"/>
+
+  <!-- CLEAN HEADER -->
+  <rect y="38" width="1200" height="58" fill="#ffffff"/>
+  <rect y="95" width="1200" height="1" fill="#d0e4f0"/>
+  <!-- Logo mark -->
+  <rect x="20" y="52" width="30" height="30" rx="7" fill="#1167a1"/>
+  <text x="27" y="72" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="800" fill="#ffffff">SC</text>
+  <!-- Brand name -->
+  <text x="58" y="72" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="700" fill="#1a2a3a">SmileCare</text>
+  <text x="150" y="72" font-family="Inter,Arial,sans-serif" font-size="13" fill="#5c7080">Services</text>
+  <text x="228" y="72" font-family="Inter,Arial,sans-serif" font-size="13" fill="#5c7080">Our Team</text>
+  <text x="316" y="72" font-family="Inter,Arial,sans-serif" font-size="13" fill="#5c7080">About</text>
+  <text x="378" y="72" font-family="Inter,Arial,sans-serif" font-size="13" fill="#5c7080">Blog</text>
+  <text x="430" y="72" font-family="Inter,Arial,sans-serif" font-size="13" fill="#5c7080">Contact</text>
+  <!-- Book appointment CTA button -->
+  <rect x="1040" y="52" width="140" height="32" rx="7" fill="#1167a1"/>
+  <text x="1064" y="73" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="600" fill="#ffffff">Book Appointment</text>
+
+  <!-- HERO SECTION -->
+  <rect y="96" width="1200" height="290" fill="#f0f7fd"/>
+  <!-- Gradient overlay -->
+  <rect y="96" width="600" height="290" fill="url(#hero-bg)" opacity="0.6"/>
+  <defs>
+    <linearGradient id="hero-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e8f4fc"/>
+      <stop offset="100%" stop-color="#eafaf6"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Hero headline -->
+  <text x="40" y="148" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="700" fill="#17a589" letter-spacing="0.08em">CHICAGO'S TRUSTED FAMILY DENTIST</text>
+  <text x="40" y="184" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="800" fill="#1a2a3a">Healthy Smiles For Every</text>
+  <text x="40" y="216" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="800" fill="#1167a1">Stage of Life</text>
+  <text x="40" y="248" font-family="Inter,Arial,sans-serif" font-size="12" fill="#5c7080">Compassionate dental care in the heart of Chicago.</text>
+  <text x="40" y="264" font-family="Inter,Arial,sans-serif" font-size="12" fill="#5c7080">Accepting new patients  same-week appointments available.</text>
+
+  <!-- Clean CTA buttons -->
+  <rect x="40" y="282" width="160" height="34" rx="7" fill="#1167a1"/>
+  <text x="80" y="304" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="600" fill="#ffffff">Book Appointment</text>
+  <rect x="216" y="282" width="130" height="34" rx="7" fill="none" stroke="#1167a1" stroke-width="2"/>
+  <text x="246" y="304" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="600" fill="#1167a1">Our Services</text>
+
+  <!-- Trust chips -->
+  <rect x="40" y="332" width="110" height="28" rx="14" fill="#fff" stroke="#d0e4f0"/>
+  <text x="58" y="350" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#1a2a3a">500+ patients</text>
+  <rect x="162" y="332" width="100" height="28" rx="14" fill="#fff" stroke="#d0e4f0"/>
+  <text x="176" y="350" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#1a2a3a"> 5-star rating</text>
+  <rect x="274" y="332" width="100" height="28" rx="14" fill="#fff" stroke="#d0e4f0"/>
+  <text x="288" y="350" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" fill="#1a2a3a">15 yrs Chicago</text>
+
+  <!-- Hero image placeholder (right side) -->
+  <rect x="650" y="106" width="520" height="262" rx="12" fill="#cce6f4"/>
+  <rect x="670" y="126" width="480" height="222" rx="8" fill="#b8ddf0" opacity="0.5"/>
+  <text x="850" y="238" font-family="Inter,Arial,sans-serif" font-size="13" fill="#1167a1" text-anchor="middle" opacity="0.7">[ dental clinic photo ]</text>
+  <circle cx="850" cy="200" r="40" fill="#1167a1" opacity="0.1"/>
+  <circle cx="850" cy="200" r="28" fill="#1167a1" opacity="0.15"/>
+
+  <!-- SERVICES SECTION -->
+  <rect y="386" width="1200" height="200" fill="#ffffff"/>
+  <text x="40" y="420" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="700" fill="#17a589" letter-spacing="0.08em">SERVICES</text>
+  <text x="40" y="445" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="700" fill="#1a2a3a">Comprehensive dental care under one roof</text>
+
+  <!-- Service cards row -->
+  <!-- Card 1 -->
+  <rect x="40"  y="462" width="178" height="104" rx="9" fill="#f0f7fd" stroke="#cce0f0"/>
+  <rect x="54"  y="476" width="30" height="30" rx="6" fill="#e8f1fb"/>
+  <text x="56"  y="497" font-family="Inter,Arial,sans-serif" font-size="16" fill="#1167a1">>·</text>
+  <text x="54"  y="526" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="700" fill="#1a2a3a">General Dentistry</text>
+  <text x="54"  y="542" font-family="Inter,Arial,sans-serif" font-size="10" fill="#5c7080">Cleanings, fillings &amp; more</text>
+  <!-- Card 2 -->
+  <rect x="230" y="462" width="178" height="104" rx="9" fill="#f0f7fd" stroke="#cce0f0"/>
+  <text x="244" y="497" font-family="Inter,Arial,sans-serif" font-size="16" fill="#1167a1">(</text>
+  <text x="244" y="526" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="700" fill="#1a2a3a">Cosmetic Dentistry</text>
+  <text x="244" y="542" font-family="Inter,Arial,sans-serif" font-size="10" fill="#5c7080">Veneers, whitening, makeovers</text>
+  <!-- Card 3 -->
+  <rect x="420" y="462" width="178" height="104" rx="9" fill="#f0f7fd" stroke="#cce0f0"/>
+  <text x="434" y="497" font-family="Inter,Arial,sans-serif" font-size="16" fill="#1167a1">=</text>
+  <text x="434" y="526" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="700" fill="#1a2a3a">Orthodontics</text>
+  <text x="434" y="542" font-family="Inter,Arial,sans-serif" font-size="10" fill="#5c7080">Braces &amp; clear aligners</text>
+  <!-- Card 4 -->
+  <rect x="610" y="462" width="178" height="104" rx="9" fill="#f0f7fd" stroke="#cce0f0"/>
+  <text x="624" y="497" font-family="Inter,Arial,sans-serif" font-size="16" fill="#17a589"><</text>
+  <text x="624" y="526" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="700" fill="#1a2a3a">Teeth Whitening</text>
+  <text x="624" y="542" font-family="Inter,Arial,sans-serif" font-size="10" fill="#5c7080">Professional in-office systems</text>
+  <!-- Card 5 -->
+  <rect x="800" y="462" width="178" height="104" rx="9" fill="#f0f7fd" stroke="#cce0f0"/>
+  <text x="814" y="497" font-family="Inter,Arial,sans-serif" font-size="16" fill="#1167a1">=,</text>
+  <text x="814" y="526" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="700" fill="#1a2a3a">Dental Implants</text>
+  <text x="814" y="542" font-family="Inter,Arial,sans-serif" font-size="10" fill="#5c7080">Permanent tooth replacement</text>
+  <!-- Card 6 -->
+  <rect x="990" y="462" width="178" height="104" rx="9" fill="#fff3f0" stroke="#fcceba"/>
+  <text x="1004" y="497" font-family="Inter,Arial,sans-serif" font-size="16" fill="#e85d26">=¨</text>
+  <text x="1004" y="526" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="700" fill="#1a2a3a">Emergency Care</text>
+  <text x="1004" y="542" font-family="Inter,Arial,sans-serif" font-size="10" fill="#5c7080">Same-day urgent appointments</text>
+
+  <!-- APPOINTMENT CTA BAND -->
+  <rect y="586" width="1200" height="60" fill="#1167a1"/>
+  <text x="180" y="620" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">Ready for your next appointment?</text>
+  <text x="540" y="620" font-family="Inter,Arial,sans-serif" font-size="13" fill="#cce8f8">Same-week availability for new patients in Chicago.</text>
+  <rect x="900" y="596" width="160" height="34" rx="7" fill="#fff"/>
+  <text x="935" y="618" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700" fill="#1167a1">Book Appointment</text>
+
+  <!-- CLEAN FOOTER -->
+  <rect y="646" width="1200" height="94" fill="#1a2a3a"/>
+  <text x="40" y="675" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="700" fill="#ffffff">SmileCare Dental Clinic</text>
+  <text x="40" y="694" font-family="Inter,Arial,sans-serif" font-size="11" fill="#7ea8bf">847 N Michigan Ave, Suite 300  ·  Chicago, IL 60611</text>
+  <text x="40" y="712" font-family="Inter,Arial,sans-serif" font-size="11" fill="#7ea8bf">(312) 555-0183  ·  appointments@smilecarechicago.com</text>
+  <text x="800" y="675" font-family="Inter,Arial,sans-serif" font-size="11" fill="#7ea8bf">Services  ·  Our Team  ·  About  ·  Blog  ·  Contact</text>
+  <text x="800" y="694" font-family="Inter,Arial,sans-serif" font-size="11" fill="#7ea8bf">Privacy Policy  ·  Terms  ·  Accessibility</text>
+  <text x="800" y="712" font-family="Inter,Arial,sans-serif" font-size="10" fill="#4a6a80">© 2026 SmileCare Dental Clinic. All rights reserved.</text>
+</svg>
